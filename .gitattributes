@@ -1,0 +1,32 @@
+
+* text=auto
+
+# Linux y Docker
+*.sh text eol=lf
+mvnw text eol=lf
+Dockerfile text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.conf text eol=lf
+
+# Codigo fuente
+*.java text eol=lf
+*.sql text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.css text eol=lf
+
+# Windows
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binarios
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.jar binary
+*.woff binary
+*.woff2 binary

@@ -1,0 +1,297 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+
+  color: #1e293b;
+  background: #f1f5f9;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+
+  --primary: #16365d;
+  --primary-hover: #234b79;
+  --surface: #ffffff;
+  --border: #e2e8f0;
+  --muted: #475569;
+  --radius: 18px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 280px;
+}
+
+button {
+  font: inherit;
+}
+
+button:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 4px;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 18px clamp(16px, 4vw, 40px);
+
+  background: var(--primary);
+  color: white;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-logo {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+
+  width: 48px;
+  height: 48px;
+
+  background: white;
+  color: var(--primary);
+
+  border-radius: 12px;
+  font-size: 27px;
+  font-weight: 750;
+}
+
+.brand-name {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.brand-description {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #dbeafe;
+}
+
+.version {
+  font-size: 13px;
+  color: #dbeafe;
+}
+
+.main-content {
+  flex: 1;
+
+  display: grid;
+  place-items: center;
+
+  padding: 40px 20px;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 480px;
+
+  padding: clamp(24px, 5vw, 40px);
+
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+
+  box-shadow: 0 12px 35px rgb(15 23 42 / 6%);
+
+  text-align: center;
+}
+
+.status-icon {
+  display: grid;
+  place-items: center;
+
+  width: 72px;
+  height: 72px;
+
+  margin: 0 auto 24px;
+  border-radius: 50%;
+
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.status-icon.success {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.status-icon.warning {
+  color: #92400e;
+  background: #fef3c7;
+}
+
+.status-icon.error {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.status-icon.neutral {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+h1 {
+  margin: 0 0 14px;
+
+  color: var(--primary);
+  font-size: clamp(24px, 4vw, 30px);
+  line-height: 1.25;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.separator {
+  height: 1px;
+  background: var(--border);
+  margin: 24px 0;
+}
+
+.detail {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.primary-button {
+  width: 100%;
+  min-height: 48px;
+
+  margin-top: 20px;
+  padding: 12px 20px;
+
+  color: white;
+  background: var(--primary);
+
+  border: none;
+  border-radius: 10px;
+
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-button:hover:not(:disabled) {
+  background: var(--primary-hover);
+}
+
+.primary-button:disabled {
+  background: #64748b;
+  cursor: wait;
+}
+
+.app-footer {
+  padding: 20px;
+  color: var(--muted);
+  text-align: center;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .app-header {
+    padding: 14px 16px;
+  }
+
+  .brand-name {
+    font-size: 19px;
+  }
+
+  .brand-description {
+    font-size: 11px;
+  }
+
+  .main-content {
+    padding: 24px 14px;
+  }
+}
+
+.technical-details {
+  margin-top: 22px;
+  padding-top: 16px;
+
+  border-top: 1px solid var(--border);
+
+  color: var(--muted);
+  text-align: left;
+  font-size: 14px;
+}
+
+.technical-details summary {
+  padding: 8px 4px;
+
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.technical-details summary:hover {
+  color: var(--primary);
+}
+
+.technical-details summary:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.technical-content {
+  margin-top: 12px;
+  padding: 16px;
+
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.technical-data {
+  margin: 0;
+}
+
+.technical-data dt {
+  margin-top: 12px;
+
+  color: #475569;
+  font-size: 12px;
+}
+
+.technical-data dt:first-child {
+  margin-top: 0;
+}
+
+.technical-data dd {
+  margin: 4px 0 0;
+
+  color: #1e293b;
+  font-size: 13px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.technical-note {
+  margin: 16px 0 0;
+  padding-top: 12px;
+
+  border-top: 1px solid var(--border);
+
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.6;
+}

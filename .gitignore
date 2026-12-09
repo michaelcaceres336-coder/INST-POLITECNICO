@@ -1,0 +1,96 @@
+
+# APP_POLI V2
+
+# JAVA / MAVEN
+**/target/
+*.class
+*.log
+*.hprof
+hs_err_pid*
+
+# NODE / REACT
+**/node_modules/
+**/dist/
+**/coverage/
+**/.vite/
+*.tsbuildinfo
+
+# CONFIGURACION PRIVADA
+.env
+.env.*
+!.env.example
+!.env.*.example
+**/application-local.yaml
+**/application-local-dev.yaml
+**/application-local.properties
+**/application-prod-private.yaml
+
+# BOVEDAS Y SECRETOS
+**/.app-poli-v2/
+**/secrets/
+**/credentials/
+**/connection.vault
+**/connection.properties
+**/installation.marker
+**/vault.key.protected
+**/totp-key-*.protected
+**/totp-key-*.marker
+**/app-poli-vault-key
+**/app-poli-totp-key-v*
+*.vault
+*.protected
+
+# CERTIFICADOS Y CLAVES
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# BASES DE DATOS Y RESPALDOS
+*.dump
+*.backup
+*.bak
+*.sql.gz
+*.csv
+*.zip
+*.tar
+*.tar.gz
+**/backups/
+**/respaldos/
+
+# DATOS PERSISTENTES
+/data/
+/storage/
+/uploads/
+/runtime/
+
+# PRUEBAS ESPECIFICAS DEL ENTORNO DEV
+**/*PostgresProbe.java
+
+# Utilidades de diagnostico
+**/FlywayConnectionProbe.java
+**/PostgresPoolProbe.java
+**/VaultDirectoryProbe.java
+**/VaultRecoveryProbe.java
+**/flyway-probe/
+
+# IDE
+**/.vscode/
+**/.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# SISTEMA OPERATIVO
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# TEMPORALES
+*.tmp
+*.temp
+*.swp
