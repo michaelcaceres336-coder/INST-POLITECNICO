@@ -28,7 +28,8 @@ import java.util.HexFormat;
 import java.util.Objects;
 import java.util.UUID;
 
-public final class WindowsTotpKeyVault {
+public final class WindowsTotpKeyVault
+        implements TotpKeyProvider {
 
     // =====================================================
     // 1. CONFIGURACION
@@ -210,6 +211,13 @@ public final class WindowsTotpKeyVault {
     // Nunca genera una clave nueva.
     // =====================================================
 
+    @Override
+    public int currentKeyVersion() {
+
+        return KEY_VERSION;
+    }
+
+    @Override
     public byte[] loadKey(
             UUID installationId,
             int keyVersion)
